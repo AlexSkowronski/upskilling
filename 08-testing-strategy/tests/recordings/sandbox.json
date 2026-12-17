@@ -1,0 +1,12 @@
+{
+  "_note": "Responses captured from the provider's sandbox. Dynamic fields (id, amount) are filled in per request by the replay.",
+  "charge_succeeded": {
+    "status": 201,
+    "body": {"id": "ch_3PfK2a9", "object": "charge", "amount": 0, "currency": "gbp", "status": "succeeded"}
+  },
+  "charge_declined": {
+    "status": 402,
+    "body": {"error": {"type": "card_error", "code": "card_declined", "message": "Your card was declined."}}
+  },
+  "decline_trigger_customer": "decline@example.com"
+}

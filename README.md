@@ -14,6 +14,7 @@ Each topic lives in its own numbered folder with a short explanation, working co
 | # | Topic | Folder |
 | --- | --- | --- |
 | 01 | Design patterns: 15 patterns in realistic Python | [`01-design-patterns`](01-design-patterns/) |
+| 08 | Testing strategy: fakes vs mocks, golden master, contract and property tests | [`08-testing-strategy`](08-testing-strategy/) |
 
 ## Running the code
 
