@@ -14,6 +14,7 @@ Each topic lives in its own numbered folder with a short explanation, working co
 | # | Topic | Folder |
 | --- | --- | --- |
 | 01 | Design patterns: 15 patterns in realistic Python | [`01-design-patterns`](01-design-patterns/) |
+| 04 | DDD building blocks: a library lending domain with aggregates and events | [`04-ddd-building-blocks`](04-ddd-building-blocks/) |
 
 ## Running the code
 
