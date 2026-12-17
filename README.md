@@ -17,6 +17,7 @@ Each topic lives in its own numbered folder with a short explanation, working co
 | 02 | Layered vs hexagonal: one booking service built both ways | [`02-layered-vs-hexagonal`](02-layered-vs-hexagonal/) |
 | 03 | SOLID refactors: a realistic before → after for each principle | [`03-solid-refactors`](03-solid-refactors/) |
 | 04 | DDD building blocks: a library lending domain with aggregates and events | [`04-ddd-building-blocks`](04-ddd-building-blocks/) |
+| 05 | Modular monolith: modules with boundaries enforced by a test | [`05-modular-monolith`](05-modular-monolith/) |
 
 ## Running the code
 
