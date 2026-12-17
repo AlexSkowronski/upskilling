@@ -21,6 +21,7 @@ Each topic lives in its own numbered folder with a short explanation, working co
 | 06 | Outbox + idempotency: reliable messaging, with crashes simulated | [`06-outbox-idempotency`](06-outbox-idempotency/) |
 | 07 | Resilient HTTP client: timeouts, retries, circuit breaker, rate limiting | [`07-resilient-http-client`](07-resilient-http-client/) |
 | 08 | Testing strategy: fakes vs mocks, golden master, contract and property tests | [`08-testing-strategy`](08-testing-strategy/) |
+| 09 | Event-driven saga: choreography vs orchestration with compensations | [`09-event-driven-saga`](09-event-driven-saga/) |
 
 ## Running the code
 
