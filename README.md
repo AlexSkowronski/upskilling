@@ -14,6 +14,7 @@ Each topic lives in its own numbered folder with a short explanation, working co
 | # | Topic | Folder |
 | --- | --- | --- |
 | 01 | Design patterns: 15 patterns in realistic Python | [`01-design-patterns`](01-design-patterns/) |
+| 07 | Resilient HTTP client: timeouts, retries, circuit breaker, rate limiting | [`07-resilient-http-client`](07-resilient-http-client/) |
 
 ## Running the code
 
