@@ -14,6 +14,7 @@ Each topic lives in its own numbered folder with a short explanation, working co
 | # | Topic | Folder |
 | --- | --- | --- |
 | 01 | Design patterns: 15 patterns in realistic Python | [`01-design-patterns`](01-design-patterns/) |
+| 09 | Event-driven saga: choreography vs orchestration with compensations | [`09-event-driven-saga`](09-event-driven-saga/) |
 
 ## Running the code
 
