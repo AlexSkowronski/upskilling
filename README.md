@@ -14,6 +14,7 @@ Each topic lives in its own numbered folder with a short explanation, working co
 | # | Topic | Folder |
 | --- | --- | --- |
 | 01 | Design patterns: 15 patterns in realistic Python | [`01-design-patterns`](01-design-patterns/) |
+| 06 | Outbox + idempotency: reliable messaging, with crashes simulated | [`06-outbox-idempotency`](06-outbox-idempotency/) |
 
 ## Running the code
 
