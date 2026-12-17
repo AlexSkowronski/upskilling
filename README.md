@@ -14,6 +14,7 @@ Each topic lives in its own numbered folder with a short explanation, working co
 | # | Topic | Folder |
 | --- | --- | --- |
 | 01 | Design patterns: 15 patterns in realistic Python | [`01-design-patterns`](01-design-patterns/) |
+| 03 | SOLID refactors: a realistic before → after for each principle | [`03-solid-refactors`](03-solid-refactors/) |
 
 ## Running the code
 
