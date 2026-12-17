@@ -39,7 +39,7 @@ from top to bottom; each test's `client.log` shows the decisions made.
 - **An open circuit stops retries mid-request**, so a failing host isn't hammered by your own retries.
 - **`Retry-After` is respected**, but never past the deadline.
 - `FakeClock` makes 60-second scenarios run in microseconds. Time is injected, never read
-  directly (topic 04's "functional core" idea again).
+  directly (the "functional core, imperative shell" idea from the course's testing module).
 
 ## Trade-offs
 
