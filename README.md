@@ -19,6 +19,7 @@ Each topic lives in its own numbered folder with a short explanation, working co
 | 04 | DDD building blocks: a library lending domain with aggregates and events | [`04-ddd-building-blocks`](04-ddd-building-blocks/) |
 | 05 | Modular monolith: modules with boundaries enforced by a test | [`05-modular-monolith`](05-modular-monolith/) |
 | 06 | Outbox + idempotency: reliable messaging, with crashes simulated | [`06-outbox-idempotency`](06-outbox-idempotency/) |
+| 07 | Resilient HTTP client: timeouts, retries, circuit breaker, rate limiting | [`07-resilient-http-client`](07-resilient-http-client/) |
 
 ## Running the code
 
