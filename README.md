@@ -14,6 +14,7 @@ Each topic lives in its own numbered folder with a short explanation, working co
 | # | Topic | Folder |
 | --- | --- | --- |
 | 01 | Design patterns: 15 patterns in realistic Python | [`01-design-patterns`](01-design-patterns/) |
+| 05 | Modular monolith: modules with boundaries enforced by a test | [`05-modular-monolith`](05-modular-monolith/) |
 
 ## Running the code
 
