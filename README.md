@@ -14,6 +14,7 @@ Each topic lives in its own numbered folder with a short explanation, working co
 | # | Topic | Folder |
 | --- | --- | --- |
 | 01 | Design patterns: 15 patterns in realistic Python | [`01-design-patterns`](01-design-patterns/) |
+| 02 | Layered vs hexagonal: one booking service built both ways | [`02-layered-vs-hexagonal`](02-layered-vs-hexagonal/) |
 
 ## Running the code
 
