@@ -7,6 +7,7 @@ dependencies = []
 
 [dependency-groups]
 dev = [
+    "hypothesis>=6",  # topic 08: property-based tests
     "pytest>=8",
     "ruff>=0.6",
 ]
